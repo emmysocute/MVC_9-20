@@ -1,0 +1,152 @@
+{
+    "projects": [
+        {
+            "project_code": "63947246",
+            "project_name": "โครงการตัวอย่างระบบระดมทุน",
+            "funding_target": 200000,
+            "end_date": "2026-01-31",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "63947245",
+            "project_name": "คอมใหม่ของภาค",
+            "funding_target": 250000,
+            "end_date": "2026-02-26",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "63947247",
+            "project_name": "Ku VS KKU",
+            "funding_target": 200,
+            "end_date": "2025-11-26",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "78124563",
+            "project_name": "KMITL Coding Camp",
+            "funding_target": 50000,
+            "end_date": "2026-01-15",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "78124463",
+            "project_name": "KDAI",
+            "funding_target": 50000,
+            "end_date": "2026-01-15",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "78124553",
+            "project_name": "KMITL NEW CO-WORKING SPACE",
+            "funding_target": 45000,
+            "end_date": "2026-09-15",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "78122233",
+            "project_name": "KMITL NEW CAR",
+            "funding_target": 45000,
+            "end_date": "2026-11-15",
+            "amount_raised": 0
+        },
+        {
+            "project_code": "78122233",
+            "project_name": "JDAI ภาคคอม อยากเล่นแมว",
+            "funding_target": 2000000,
+            "end_date": "2025-11-15",
+            "amount_raised": 0
+        }
+    ],
+    "rewards": [
+        {
+            "reward_name": "ใบขอบคุณดิจิทัล",
+            "min_support": 100,
+            "quantity_left": 1000,
+            "project_code": "63947246",
+            "reward_code": "01"
+        },
+        {
+            "reward_name": "สติกเกอร์โครงการ",
+            "min_support": 300,
+            "quantity_left": 500,
+            "project_code": "63947246",
+            "reward_code": "02"
+        },
+        {
+            "reward_name": "เสื้อยืดที่ระลึก",
+            "min_support": 900,
+            "quantity_left": 120,
+            "project_code": "63947246",
+            "reward_code": "03"
+        }
+    ],
+    "user": [
+        {
+            "user_code": 123,
+            "support": 1000,
+            "project_code": "63947246",
+            "reward_code": "03",
+            "status": ""
+        },
+        {
+            "user_code": 124,
+            "support": 2000,
+            "project_code": "63947246",
+            "status": ""
+        },
+        {
+            "user_code": 125,
+            "support": 2000,
+            "project_code": "63947245",
+            "status": ""
+        },
+        {
+            "user_code": 132,
+            "support": 2000,
+            "project_code": "63947247",
+            "status": ""
+        },
+        {
+            "user_code": 133,
+            "support": 100,
+            "project_code": "63947247",
+            "status": "",
+            "reward_code": "03"
+        },
+        {
+            "user_code": 999,
+            "support": 2000000,
+            "project_code": "78122233",
+            "status": "",
+            "reward_code": "03"
+        },
+        {
+            "user_code": 145,
+            "support": 2006,
+            "project_code": "78124463",
+            "status": "",
+            "reward_code": "02"
+        },
+        {
+            "user_code": 137,
+            "support": 1000,
+            "project_code": "78122233",
+            "status": "",
+            "reward_code": "03"
+        },
+        {
+            "user_code": 675,
+            "support": 8077,
+            "project_code": "78124463",
+            "status": "",
+            "reward_code": "03"
+        },
+        {
+            "user_code": 135,
+            "support": 20000,
+            "project_code": "78124553",
+            "status": "",
+            "reward_code": "03"
+        }
+    ]
+}
